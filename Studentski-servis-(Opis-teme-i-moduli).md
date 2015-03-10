@@ -15,8 +15,8 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
 **4. Pregled prijava na oglas**
-*poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase
+* poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase
 
 **5. Pregled profila korisnika**
-*poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
-*studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
+* poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
+* studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
