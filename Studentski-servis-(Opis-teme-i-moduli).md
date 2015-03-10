@@ -1,5 +1,5 @@
 Welcome to the stud-servis wiki!
 
-Opis teme:
+**Opis teme:**
 
-Moduli:
+**Moduli:**
