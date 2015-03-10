@@ -8,7 +8,7 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 **1. Prijava**
 * u sistemu postoje tri tipa korisnika: administrator, student, poslodavac
 
-**2.Pregled i pretraga poslova po kategorijama**
+**2. Pregled i pretraga poslova po kategorijama**
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
 
 **3. Unos i ažuriranje oglasa**
