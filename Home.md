@@ -3,6 +3,6 @@
 
 * 10.3.2015.
 
-** [Opis teme i moduli](https://github.com/farisca/stud-servis/wiki/Studentski-servis-(Opis-teme-i-moduli))
+* * [Opis teme i moduli](https://github.com/farisca/stud-servis/wiki/Studentski-servis-(Opis-teme-i-moduli))
 
-** [Tehnoloski stek](https://github.com/farisca/stud-servis/wiki/Tehnoloski-stek)
+* * [Tehnoloski stek](https://github.com/farisca/stud-servis/wiki/Tehnoloski-stek)
