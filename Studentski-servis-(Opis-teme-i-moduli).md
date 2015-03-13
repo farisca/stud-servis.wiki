@@ -39,7 +39,11 @@ _3. Unos i ažuriranje oglasa_
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
 _4. Pregled prijava na oglas_
-* poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase
+* poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase. Prijave su prikazane od najnovije do najstarije. Prikaz prijave uključuje:
+* naziv posla, uključujući link za prikaz podataka o tom poslu
+* ime i prezime studenta koji se prijavio, s mogućnošću prikaza podataka o tom studentu
+* napomenu koju je napisao student
+* opciju "Obriši prijavu" kojom se prijava briše.
 
 _5. Pregled profila korisnika_
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
