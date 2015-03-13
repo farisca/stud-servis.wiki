@@ -5,7 +5,8 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 
 **Moduli:**
 
-**1. Prijava**
+_1. Prijava_
+
 Modul obuhvata:
 * kreiranje korisničkog računa i unos podataka o studentu/poslodavcu
 * mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
