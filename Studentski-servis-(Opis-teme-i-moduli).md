@@ -10,17 +10,18 @@ _1. Prijava_
 Modul obuhvata:
 * kreiranje korisničkog računa i unos podataka o studentu/poslodavcu
 * mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
+
 U sistemu postoje tri tipa korisnika: administrator, student, poslodavac
 
-**2. Pregled i pretraga poslova po kategorijama**
+_2. Pregled i pretraga poslova po kategorijama_
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
 
-**3. Unos i ažuriranje oglasa**
+_3. Unos i ažuriranje oglasa_
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
-**4. Pregled prijava na oglas**
+_4. Pregled prijava na oglas_
 * poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase
 
-**5. Pregled profila korisnika**
+_5. Pregled profila korisnika_
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
 * studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
