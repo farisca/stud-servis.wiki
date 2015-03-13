@@ -13,6 +13,8 @@ Modul obuhvata:
 
 Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
 * ime i prezime
+* korisničko ime (duga minimalno 5, a maksimalno 15 znakova)
+* šifra (minimalno 5 znakova, MD5 heširanje)
 * datum rođenja
 * lokacija
 * podaci o obrazovanju
@@ -22,11 +24,13 @@ Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pi
 
 Ukoliko je u pitanju poslodavac, unose se sljedeći podaci:
 * naziv kompanije
+* korisničko ime (duga minimalno 5, a maksimalno 15 znakova)
+* šifra (minimalno 5 znakova, MD5 heširanje)
 * lokacija
 * opis kompanije
 * kontakt podaci.
 
-Moguće je da korisnik zaboravi svoju šifru. U tom slučaju mu se prikazuje tajno pitanje i ukoliko je uneseni odgovor tačan, šalje mu se e-mail s linkom za izmjenu šifre.
+Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti e-mail, te mu se prikazuje tajno pitanje, i ukoliko je uneseni odgovor tačan, šalje se e-mail s linkom za izmjenu šifre.
 
 _2. Pregled i pretraga poslova po kategorijama_
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
