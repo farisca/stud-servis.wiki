@@ -11,7 +11,22 @@ Modul obuhvata:
 * kreiranje korisničkog računa i unos podataka o studentu/poslodavcu
 * mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
 
-U sistemu postoje tri tipa korisnika: administrator, student, poslodavac
+Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
+* ime i prezime
+* datum rođenja
+* lokacija
+* podaci o obrazovanju
+* CV
+* kontakt podaci
+* tajno pitanje i odgovor (u slučaju da korisnik zaboravi šifru).
+
+Ukoliko je u pitanju poslodavac, unose se sljedeći podaci:
+* naziv kompanije
+* lokacija
+* opis kompanije
+* kontakt podaci.
+
+Moguće je da korisnik zaboravi svoju šifru. U tom slučaju mu se prikazuje tajno pitanje i ukoliko je uneseni odgovor tačan, šalje mu se e-mail s linkom za izmjenu šifre.
 
 _2. Pregled i pretraga poslova po kategorijama_
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
