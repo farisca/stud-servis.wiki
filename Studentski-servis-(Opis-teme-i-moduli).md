@@ -51,3 +51,5 @@ Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase.
 ### 5. Pregled profila korisnika
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
 * studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
+
+# ER dijagram
