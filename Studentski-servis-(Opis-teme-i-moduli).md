@@ -13,7 +13,6 @@ Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pi
 * ime i prezime
 * korisničko ime (duga minimalno 5, a maksimalno 15 znakova)
 * šifra (minimalno 5 znakova, MD5 heširanje)
-* datum rođenja
 * lokacija
 * podaci o obrazovanju
 * CV
