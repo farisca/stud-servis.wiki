@@ -59,8 +59,9 @@ _1.4. Prijava na oglas_
 
 Nakon sto korisnik pregleda oglas, omogućeno mu je da se na isti prijavi. Prijava oglasa je omogućena samo za korisnike tipa studenta, te ukoliko je tip korisnika različit od zadanog tipa isti se redirekta na modul za prijavu korisnika.
 
-### 3. Unos i ažuriranje oglasa
-* poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
+### 3. Unos, ažuriranje i pregled oglasa
+* poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih
+* kreirane oglase mogu vidjeti svi korisnici  
 
 _3.1. Unos oglasa_
 
@@ -74,6 +75,8 @@ _3.2. Ažuriranje oglasa_
 
 * oglas može biti ažuriran samo od strane korsinika koji ga je i objavio
 * ovom opcijom će biti omogućena izmjena svih unesenih podataka 
+
+_3.3. Pregled oglasa_
 
 ### 4. Pregled prijava na oglas
 
