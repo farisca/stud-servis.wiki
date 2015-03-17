@@ -43,10 +43,13 @@ Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti
 
 Poslodavci su u mogućnosti pregledati pristigle prijave na oglase i to:
 
-4.1. Sve pristigle prijave
+_4.1. Sve pristigle prijave_
 
-4.2. Aktivne prijave na pojedinacne oglase
+Sve pristigle prijave su sortirane po datumu kreiranja prijave. Prijave su prikazane u gridu. Moguce je otvoriti svaku od pojedinacnih prijava te pregledati detalje. 
 
+_4.2. Aktivne prijave na pojedinacne oglase_
+
+Poslodavas ima mogucnost i da prikaze prijave na aktivne oglase odabirom nekog od oglasa u comboboxu.
  Prijave su prikazane od najnovije do najstarije. 
 
 Prikaz prijave uključuje:
