@@ -1,0 +1,1 @@
+![ERD](https://raw.githubusercontent.com/farisca/stud-servis/master/docs/erd.png)
