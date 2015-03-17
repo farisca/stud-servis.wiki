@@ -7,9 +7,7 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 
 ## 1. Prijava
 
-Modul obuhvata:
-
-_1. kreiranje korisničkog računa i unos podataka o studentu/poslodavcu._
+_1. Kreiranje korisničkog računa i unos podataka o studentu/poslodavcu._
 
 Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
 * ime i prezime
@@ -36,13 +34,13 @@ _1.3. Opcija "zaboravljena šifra"_
 
 Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti e-mail, te mu se prikazuje tajno pitanje, i ukoliko je uneseni odgovor tačan, šalje se e-mail s linkom za izmjenu šifre.
 
-**2. Pregled i pretraga poslova po kategorijama**
+## 2. Pregled i pretraga poslova po kategorijama
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
 
-**3. Unos i ažuriranje oglasa**
+## 3. Unos i ažuriranje oglasa
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
-**4. Pregled prijava na oglas**
+## 4. Pregled prijava na oglas
 
 Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase. Prijave su prikazane od najnovije do najstarije. Prikaz prijave uključuje:
 * naziv posla, uključujući link za prikaz podataka o tom poslu
@@ -50,6 +48,6 @@ Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase.
 * napomenu koju je napisao student
 * opciju "Obriši prijavu" kojom se prijava briše.
 
-**5. Pregled profila korisnika**
+## 5. Pregled profila korisnika
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
 * studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
