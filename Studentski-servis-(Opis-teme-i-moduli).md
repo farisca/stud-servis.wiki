@@ -41,11 +41,19 @@ Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti
 
 ### 4. Pregled prijava na oglas
 
-Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase. Prijave su prikazane od najnovije do najstarije. Prikaz prijave uključuje:
-* naziv posla, uključujući link za prikaz podataka o tom poslu
+Poslodavci su u mogućnosti pregledati pristigle prijave na oglase i to:
+
+4.1. Sve pristigle prijave
+
+4.2. Aktivne prijave na pojedinacne oglase
+
+ Prijave su prikazane od najnovije do najstarije. 
+
+Prikaz prijave uključuje:
 * ime i prezime studenta koji se prijavio, s mogućnošću prikaza podataka o tom studentu
 * napomenu koju je napisao student
-* opciju "Obriši prijavu" kojom se prijava briše.
+* oglas na koji je izvrsena prijava
+* opciju "Obradi prijavu" kojom se prijava oznacava kao obradjena
 
 ### 5. Pregled profila korisnika
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
