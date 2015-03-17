@@ -8,8 +8,8 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 **_1. Prijava_**
 
 Modul obuhvata:
-* kreiranje korisničkog računa i unos podataka o studentu/poslodavcu
-* mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
+1. kreiranje korisničkog računa i unos podataka o studentu/poslodavcu
+2. mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
 
 Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
 * ime i prezime
