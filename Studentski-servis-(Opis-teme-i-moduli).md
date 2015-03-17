@@ -1,11 +1,11 @@
 
-**Opis teme:**
+# Opis teme:
 
 Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi i poslova. Poslodavcima je omogućeno dodavanje oglasa. Nakon prijave na stranicu i popunjavanja osnovih podataka, studentu je omogućen pregled oglasa za poslove koristeći kategorije ili pretragu. U slučaju da se student prijavi na neki od poslova, poslodavacu stiže obavijest o prijavi, te može pogledati profil studenta. 
 
 **Moduli:**
 
-**_1. Prijava_**
+**1. Prijava**
 
 Modul obuhvata:
 
@@ -30,17 +30,19 @@ Ukoliko je u pitanju poslodavac, unose se sljedeći podaci:
 * opis kompanije
 * kontakt podaci.
 
-_2. mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"_
+_1.2. Mogućnost logiranja na web stranicu_
+
+_1.3. Opcija "zaboravljena šifra"_
 
 Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti e-mail, te mu se prikazuje tajno pitanje, i ukoliko je uneseni odgovor tačan, šalje se e-mail s linkom za izmjenu šifre.
 
-_2. Pregled i pretraga poslova po kategorijama_
+**2. Pregled i pretraga poslova po kategorijama**
 * na početnoj stranici se prikazuje lista posljednjih oglasa. Odabirom kategorije ili unošenjem ključne riječi se oglasi filtriraju. Ukoliko je student logiran, omogućena mu je prijava na oglas.
 
-_3. Unos i ažuriranje oglasa_
+**3. Unos i ažuriranje oglasa**
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
-**_4. Pregled prijava na oglas_**
+**4. Pregled prijava na oglas**
 
 Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase. Prijave su prikazane od najnovije do najstarije. Prikaz prijave uključuje:
 * naziv posla, uključujući link za prikaz podataka o tom poslu
@@ -48,6 +50,6 @@ Poslodavci su u mogućnosti pregledati pristigle prijave na pojedinačne oglase.
 * napomenu koju je napisao student
 * opciju "Obriši prijavu" kojom se prijava briše.
 
-_5. Pregled profila korisnika_
+**5. Pregled profila korisnika**
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
 * studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
