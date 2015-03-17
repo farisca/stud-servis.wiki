@@ -7,7 +7,7 @@ Studentski servis je web aplikacija koja omogućava studentima pronalazak praksi
 
 ### 1. Prijava
 
-_1. Kreiranje korisničkog računa i unos podataka o studentu/poslodavcu._
+_1.1. Kreiranje korisničkog računa i unos podataka o studentu/poslodavcu._
 
 Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
 * ime i prezime
