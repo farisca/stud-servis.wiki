@@ -34,18 +34,18 @@ _1.3. Opcija "zaboravljena šifra"_
 Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti e-mail, te mu se prikazuje tajno pitanje, i ukoliko je uneseni odgovor tačan, šalje se e-mail s linkom za izmjenu šifre.
 
 ### 2. Pregled i pretraga poslova po kategorijama
-_1.1. Pregled aktivnih oglasa
+_1.1. Pregled aktivnih oglasa_
 
 Na početnoj stranici se prikazuje lista svih aktivnih oglasa. Aktivnim oglasima smatramo oglase čije je vrijeme trajanja važeće. Također ova lista je dostupna svim korisnicima. 
 
-_1.2. Mogućnost filtriranja oglasa
+_1.2. Mogućnost filtriranja oglasa_
 
 Korisniku će biti omogućena tri načina filtriranja oglasa. Načini filtiranja su sljedeći:
 * Filtriranje pomoću liste kategorija - navigacijska traka će sadržavati predefinisane kategorije. Klikom na određenu kategoriju korisniku će biti prikazani samo oglasi koji pripadaju datoj kategoriji. 
 * Filtriranje pomoću ključne riječi - korisniku će biti omogućeno unošenje ključne riječi pri čemu će biti prikazani oglasi koji u opisu sadrže datu riječ ili riječi.
 * Kombinovanje filtriranja pomoću liste kategorija i unosa ključne riječi
 
-_1.3. Pregled oglasa
+_1.3. Pregled oglasa_
 
 Svaki korisnik će moći da pogleda željeni oglas. Svaki oglas se sastoji od sljedećih podataka:
 * Kategorija kojoj oglas pripada. Ovaj podatak je neka od unaprijed predefinisanih kategorija
@@ -55,7 +55,7 @@ Svaki korisnik će moći da pogleda željeni oglas. Svaki oglas se sastoji od sl
 * Datum objave oglasa. 
 * Datum do kada traje oglas. Datum trajanja mora biti različit od datuma objave i datum trajanja mora biti veći od datuma objave oglasa
 
-_1.4. Prijava na oglas
+_1.4. Prijava na oglas_
 
 Nakon sto korisnik pregleda oglas, omogućeno mu je da se na isti prijavi. Prijava oglasa je omogućena samo za korisnike tipa studenta, te ukoliko je tip korisnika različit od zadanog tipa isti se redirekta na modul za prijavu korisnika.
 
