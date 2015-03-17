@@ -39,17 +39,18 @@ Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti
 ### 3. Unos i ažuriranje oglasa
 * poslodavci koji su prijavljeni na stranicu imaju mogućnost kreiranja novih oglasa te ažuriranja postojećih 
 
-_3.1. Unos oglasa
+_3.1. Unos oglasa_
 
 Prilkom kreiranja oglasa potrebno je unijeti sljedeće podatke:
-*kategoriju kojoj će pripadati
-*opis oglasa
-*lokaciju
-*trajanje oglasa
+* kategoriju kojoj će pripadati
+* opis oglasa
+* lokaciju
+* trajanje oglasa
 
-_3.2. Ažuriranje oglasa
+_3.2. Ažuriranje oglasa_
 
-*oglas može biti ažuriran samo od strane korsinika koji ga je i objavio
+* oglas može biti ažuriran samo od strane korsinika koji ga je i objavio
+* ovom opcijom će biti omogućena izmjena svih unesenih podataka 
 
 ### 4. Pregled prijava na oglas
 
