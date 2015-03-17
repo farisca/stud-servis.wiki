@@ -11,8 +11,6 @@ Modul obuhvata:
 
 _1. kreiranje korisničkog računa i unos podataka o studentu/poslodavcu._
 
-2. mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"
-
 Prilikom kreiranja novog korisničkog računa potrebno je odabrati da li je u pitanju student ili poslodavac. Ukoliko korisnički račun kreira student, unose se sljedeći podaci:
 * ime i prezime
 * korisničko ime (duga minimalno 5, a maksimalno 15 znakova)
@@ -31,6 +29,8 @@ Ukoliko je u pitanju poslodavac, unose se sljedeći podaci:
 * lokacija
 * opis kompanije
 * kontakt podaci.
+
+_2. mogućnost logiranja na web stranicu, s opcijom "zaboravljena šifra"_
 
 Moguće je da korisnik zaboravi svoju šifru. U tom slučaju je potrebno unijeti e-mail, te mu se prikazuje tajno pitanje, i ukoliko je uneseni odgovor tačan, šalje se e-mail s linkom za izmjenu šifre.
 
