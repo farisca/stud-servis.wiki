@@ -99,7 +99,9 @@ Prikaz prijave uključuje:
 
 ### 5. Pregled profila korisnika
 _5.1. Pregled profila studenata_
+
 Poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas.
 
 _5.2. Pregled profila poslodavaca_
+
 Studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani.
