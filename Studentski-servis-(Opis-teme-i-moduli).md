@@ -98,5 +98,7 @@ Prikaz prijave uključuje:
 * opciju "Obradi prijavu" kojom se prijava oznacava kao obradjena
 
 ### 5. Pregled profila korisnika
+_5.1. Pregled profila studenata_
 * poslodavcima je omogućen pregled profila studenata koji su se prijavili na oglas
+_5.2. Pregled profila poslodavaca_
 * studenti su u mogućnosti pregledati profil poslodavca za kog su zainteresirani
