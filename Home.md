@@ -12,5 +12,4 @@
 * [Opis teme i moduli](https://github.com/farisca/stud-servis/wiki/Studentski-servis-(Opis-teme-i-moduli)) -updated
 
 **22.3.2015.**
-
-*[Dokumentacija servisa](https://github.com/farisca/stud-servis/wiki/Dokumentacija-servisa)
+* [Dokumentacija servisa](https://github.com/farisca/stud-servis/wiki/Dokumentacija-servisa)
