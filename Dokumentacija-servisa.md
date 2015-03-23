@@ -1,5 +1,6 @@
 ## Categories
-**Opis:** Prikaz podataka o kategoriji na osnovu id-ja.
+***
+**Opis:** Prikaz podataka o kategoriji na osnovu id-ja.  
 **URL:** /kategorija/[kategorija_id]  
 **Metoda:** GET  
 **URL parametri:**  [kategorija_id]  
