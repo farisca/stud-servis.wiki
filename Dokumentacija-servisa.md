@@ -23,23 +23,36 @@
 **URL parametri:** -  
 **Podaci:**  
 ```javascript
-{ "category" : { "name" : [string] } }
+{ 
+  "category" : { 
+    "name" : [string] 
+  } 
+}
 ```  
-**Odgovor servisa:**   
+**Odgovor servisa:** status 201   
 ```json
-{"id":5,"name":"elektrotehnika","created_at":"2015-03-23T13:27:45.540Z","updated_at":"2015-03-23T13:27:45.540Z"}
+{
+  "id": [integer],
+  "name": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
 ```  
 ***
 
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
-**Metoda:** POST  
-**URL parametri:** -  
+**Opis:** Izmjena kategorije na osnovu njenog id-ja.  
+**URL:** /kategorija/[category_id]  
+**Metoda:** PUT  
+**URL parametri:** category_id  
 **Podaci:**  
-
-PUT kategorija  (localhost:3000/categories/6)
-saljem: { "category" : { "name" : "informatika" }}
-dobivam: status 200
+```json
+{ 
+  "category" : { 
+    "name" : [string] 
+  }
+}
+```
+**Odgovor servisa:** status 200
 {
     "id": 6,
     "name": "informatika",
