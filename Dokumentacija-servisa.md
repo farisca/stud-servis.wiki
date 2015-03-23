@@ -1,14 +1,3 @@
-## Oglasi
-
-**Naslov:** Dohvat podataka o jednom oglasu  
-**Opis:** Omogućen je prikaz podataka o oglasu na osnovu njegovog id-ja.  
-**URL:** .../jobs/[job_id]  
-**Metoda:** GET  
-**URL parametri:** [job_id]  
-**Podaci:** -  
-**Odgovor servisa:** Kod 200: {   
-**Primjer poziva:** .../jobs/[job_id]  
-
 ## Categories
 **Opis:** Prikaz podataka o kategoriji na osnovu id-ja.
 **URL:** /kategorija/[kategorija_id]  
@@ -50,9 +39,9 @@ dobivam: status 200
 
 DELETE kategorija (localhost:3000/categories/6)
 dobivam: status 204
--------------------------------------------------------------------------------------------------
-Lokacija
--------------------------------------------------------------------------------------------------
+
+## Locations
+
 GET lokacija
 {"id":1,"city":"Sarajevo","created_at":"2015-03-23T13:19:35.312Z","updated_at":"2015-03-23T13:19:35.312Z"}
 
@@ -72,9 +61,9 @@ dobivam:
 
 DELETE lokacije (localhost:3000/locations/5)
 dobivam: 204
--------------------------------------------------------------------------------------------------
-Users
--------------------------------------------------------------------------------------------------
+
+## Users
+
 GET users
 {"user":{"id":1,"username":"faris","email":"cakaric","role":1,"active":1,"created_at":"2015-03-23T13:33:28.362Z","updated_at":"2015-03-23T13:33:28.362Z"}}
 
@@ -110,9 +99,9 @@ dobivam: status 200
 }
 DELETE users (localhost:3000/users/12)
 dobivam: status 204
--------------------------------------------------------------------------------------------------
-Companies
--------------------------------------------------------------------------------------------------
+
+## Companies
+
 GET companies
 {"id":1,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:46:18.376Z","updated_at":"2015-03-23T13:46:18.376Z"}
 
@@ -137,9 +126,9 @@ dobivam: status 200
 
 DELETE companies
 dobivma: status 204
--------------------------------------------------------------------------------------------------
-Jobs
--------------------------------------------------------------------------------------------------
+
+## Jobs
+
 GET jobs (localhost:3000/jobs/2)
 dobivam: 
 {
@@ -197,9 +186,9 @@ dobivam: status 200
 
 DELETE job (localhost:3000/jobs/2)
 dobivam: 204
--------------------------------------------------------------------------------------------------
-Student
--------------------------------------------------------------------------------------------------
+
+## Students
+
 GET student (localhost:3000/students/5)
 dobivam: 
 {
@@ -249,9 +238,9 @@ dobivam:
 
 DELETE student (localhost:3000/students/6)
 dobivam: status 204
--------------------------------------------------------------------------------------------------
-Registration
--------------------------------------------------------------------------------------------------
+
+## Registrations
+
 GET registration
 dobivam: status 200
 {
