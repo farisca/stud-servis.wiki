@@ -29,7 +29,7 @@
   } 
 }
 ```  
-**Odgovor servisa:** status 201   
+**Odgovor servisa:** CODE 201   
 ```json
 {
   "id": [integer],
@@ -43,7 +43,7 @@
 **Opis:** Izmjena kategorije na osnovu njenog id-ja.  
 **URL:** /kategorija/[category_id]  
 **Metoda:** PUT  
-**URL parametri:** category_id  
+**URL parametri:** [category_id]  
 **Podaci:**  
 ```json
 { 
@@ -52,7 +52,7 @@
   }
 }
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 {
     "id": 6,
     "name": "informatika",
@@ -61,14 +61,12 @@
 }
 ***
 
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
-**Metoda:** POST  
-**URL parametri:** -  
-**Podaci:**  
-
-DELETE kategorija (localhost:3000/categories/6)
-dobivam: status 204
+**Opis:** Brisanje kategorije na osnovu id-ja.  
+**URL:** /kategorija/[category_id]  
+**Metoda:** DELETE  
+**URL parametri:** [category_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204  
 
 ## Locations
 ***
