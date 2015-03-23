@@ -53,12 +53,14 @@
 }
 ```
 **Odgovor servisa:** CODE 200
+```json
 {
-    "id": 6,
-    "name": "informatika",
-    "created_at": "2015-03-23T19:23:46.493Z",
-    "updated_at": "2015-03-23T19:23:59.993Z"
+    "id": [integer],
+    "name": [string],
+    "created_at": [datetime],
+    "updated_at": [datetime]
 }
+```
 ***
 
 **Opis:** Brisanje kategorije na osnovu id-ja.  
