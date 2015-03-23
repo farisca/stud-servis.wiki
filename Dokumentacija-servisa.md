@@ -8,10 +8,10 @@
 **Odgovor servisa:** status 200
 ```json
 {
-"id": [integer],
-"name": [string],
-"created_at": [datetime],
-"updated_at": [datetime]
+  "id": [integer],
+  "name": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```   
 
