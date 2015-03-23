@@ -14,8 +14,13 @@
 **Metoda:** GET 
 **URL parametri:**  [kategorija_id]  
 **Podaci:** -  
-**Odgovor servisa:**
-{"id":1,"name":"elektrotehnika","created_at":"2015-03-23T13:12:13.823Z","updated_at":"2015-03-23T13:12:13.823Z"}
+**Odgovor servisa:** status 200
+{
+"id": [integer],
+"name": [string],
+"created_at": [datetime],
+"updated_at": [datetime]
+}
 
 POST kategorija
 saljem: { "category" : { "name" : "elektrotehnika" }}
