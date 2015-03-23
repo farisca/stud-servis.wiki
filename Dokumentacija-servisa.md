@@ -120,10 +120,10 @@ PUT lokacije (localhost:3000/locations/3)
 saljem: { "location" : { "city" : "Novo Sarajevo" }}
 dobivam: 
 {
-    "id": 3,
-    "city": "Novo Sarajevo",
-    "created_at": "2015-03-23T19:25:30.203Z",
-    "updated_at": "2015-03-23T19:25:51.755Z"
+  "id": [integer],
+  "city": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ***
 
@@ -139,23 +139,40 @@ dobivam:
 GET users
 **Odgovor servisa:** status 200
 ```json
-{"user":{"id":1,"username":"faris","email":"cakaric","role":1,"active":1,"created_at":"2015-03-23T13:33:28.362Z","updated_at":"2015-03-23T13:33:28.362Z"}}
+{
+  "user" : { 
+    "id": [integer],
+    "username": [string],
+    "email": [string],
+    "role": [integer],
+    "active": [integer],
+    "created_at": [datetime],
+    "updated_at": [datetime]
+  }
+}
 ```
 POST users
 saljem: 
 ```json
-{"user":{"username" : "faris", "email" : "cakaric" , "role":1, "active":1}}
+{
+  "user" : {
+    "username": [string], 
+    "email": [string], 
+    "role": [integer], 
+    "active": [integer]
+  }
+}
 ```
 **Odgovor servisa:** status 201
 ```json
 {
-    "id": 11,
-    "username": "faris",
-    "email": "cakaric",
-    "role": 1,
-    "active": 1,
-    "created_at": "2015-03-23T14:48:17.762Z",
-    "updated_at": "2015-03-23T14:48:17.762Z"
+    "id": [integer],
+    "username": [string],
+    "email": [string],
+    "role": [integer],
+    "active": [integer],
+    "created_at": [datetime],
+    "updated_at": [datetime]
 }
 ```
 PUT users (localhost:3000/users/1)
