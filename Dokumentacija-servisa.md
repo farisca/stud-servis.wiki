@@ -127,18 +127,17 @@ dobivam:
 }
 ***
 
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
-**Metoda:** POST  
+**Opis:** Brisanje lokacije na osnovu id-ja.  
+**URL:** /locations/[location_id]  
+**Metoda:** DELETE  
 **URL parametri:** -  
-**Podaci:**  
-
-DELETE lokacije (localhost:3000/locations/5)
-dobivam: 204
+**Podaci:** -   
+**Odgovor servisa:** status 204
 
 ## Users
 
 GET users
+**Odgovor servisa:** status 200
 ```json
 {"user":{"id":1,"username":"faris","email":"cakaric","role":1,"active":1,"created_at":"2015-03-23T13:33:28.362Z","updated_at":"2015-03-23T13:33:28.362Z"}}
 ```
@@ -147,7 +146,7 @@ saljem:
 ```json
 {"user":{"username" : "faris", "email" : "cakaric" , "role":1, "active":1}}
 ```
-dobivam: 
+**Odgovor servisa:** status 201
 ```json
 {
     "id": 11,
@@ -169,7 +168,7 @@ saljem:
     "active": 1
 }
 ```
-dobivam: status 200
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 1,
@@ -182,11 +181,12 @@ dobivam: status 200
 }
 ```
 DELETE users (localhost:3000/users/12)
-dobivam: status 204
+**Odgovor servisa:** status 204
 
 ## Companies
 
 GET companies
+**Odgovor servisa:** status 200
 ```json
 {"id":1,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:46:18.376Z","updated_at":"2015-03-23T13:46:18.376Z"}
 ```
@@ -195,7 +195,7 @@ saljem:
 ```json
 {"company":{"user_id" : 1, "name" : "ETF" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
 ```
-dobivam: status 201 
+**Odgovor servisa:** status 201
 ```json
 {"id":3,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:47:03.364Z","updated_at":"2015-03-23T13:47:03.364Z"}
 ```
@@ -204,7 +204,7 @@ saljem:
 ```json
 {"company":{"user_id" : 1, "name" : "API" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
 ```
-dobivam: status 200
+**Odgovor servisa:** status 200
 ```json
 {
    "id": 4,
@@ -219,12 +219,12 @@ dobivam: status 200
 }
 ```
 DELETE companies
-dobivma: status 204
+**Odgovor servisa:** status 204
 
 ## Jobs
 
 GET jobs (localhost:3000/jobs/2)
-dobivam: 
+**Odgovor servisa:** status 200
 ```json
 {
    "id": 2,
@@ -248,7 +248,7 @@ saljem:
     "duration": "2015-05-23T14:52:56.470Z"
 }
 ```
-dobivam: status 201
+**Odgovor servisa:** status 201
 ```json
 {
     "id": 3,
@@ -272,7 +272,7 @@ saljem:
     "duration": "2015-05-23T14:52:56.470Z"
 }
 ```
-dobivam: status 200
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 2,
@@ -286,12 +286,12 @@ dobivam: status 200
 }
 ```
 DELETE job (localhost:3000/jobs/2)
-dobivam: 204
+**Odgovor servisa:** status 204
 
 ## Students
 
 GET student (localhost:3000/students/5)
-dobivam: 
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 5,
@@ -311,7 +311,7 @@ saljem:
 ```json
 {"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"etf", "cv":"proba", "user_id":1}}
 ```
-dobivam: status 201
+**Odgovor servisa:** status 201
 ```json
 {
     "id": 5,
@@ -331,7 +331,7 @@ saljem:
 ```json
 {"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"ETF", "cv":"proba", "user_id":3}}
 ```
-dobivam:
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 5,
@@ -347,12 +347,12 @@ dobivam:
 }
 ```
 DELETE student (localhost:3000/students/6)
-dobivam: status 204
+**Odgovor servisa:** status 204
 
 ## Registrations
 
 GET registration
-dobivam: status 200
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 1,
@@ -369,7 +369,7 @@ saljem:
 ```json
 {"registration":{"job_id" : 1, "student_id" : 2 , "time":"2015-03-23T13:19:35.312Z", "active":1}}
 ```
-dobivam: status 201
+**Odgovor servisa:** status 201
 ```json
 {
     "id": 1,
@@ -386,7 +386,7 @@ saljem:
 ```json
 {"registration":{"job_id" : 1, "student_id" : 2 , "time":"2014-03-23T13:19:35.312Z", "active":0}}
 ```
-dobivam: status 200
+**Odgovor servisa:** status 200
 ```json
 {
     "id": 1,
@@ -399,4 +399,5 @@ dobivam: status 200
 }
 ```
 DELETE registration (localhost:3000/registrations/3)
-dobivam: status 204, a u slucaju greske 404
+**Odgovor servisa:** status 204
+, a u slucaju greske 404
