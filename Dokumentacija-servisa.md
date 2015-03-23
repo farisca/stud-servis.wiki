@@ -29,6 +29,13 @@
 ```json
 {"id":5,"name":"elektrotehnika","created_at":"2015-03-23T13:27:45.540Z","updated_at":"2015-03-23T13:27:45.540Z"}
 ```  
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 PUT kategorija  (localhost:3000/categories/6)
 saljem: { "category" : { "name" : "informatika" }}
@@ -39,18 +46,46 @@ dobivam: status 200
     "created_at": "2015-03-23T19:23:46.493Z",
     "updated_at": "2015-03-23T19:23:59.993Z"
 }
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 DELETE kategorija (localhost:3000/categories/6)
 dobivam: status 204
 
 ## Locations
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 GET lokacija
 {"id":1,"city":"Sarajevo","created_at":"2015-03-23T13:19:35.312Z","updated_at":"2015-03-23T13:19:35.312Z"}
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 POST lokacija
 saljem: { "location" : { "city" : "Zenica" }}
 dobivam: {"id":2,"city":"Zenica","created_at":"2015-03-23T13:21:10.737Z","updated_at":"2015-03-23T13:21:10.737Z"}
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 PUT lokacije (localhost:3000/locations/3)
 saljem: { "location" : { "city" : "Novo Sarajevo" }}
@@ -61,6 +96,13 @@ dobivam:
     "created_at": "2015-03-23T19:25:30.203Z",
     "updated_at": "2015-03-23T19:25:51.755Z"
 }
+***
+
+**Opis:** Kreiranje nove kategorije.  
+**URL:** /kategorija  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 
 DELETE lokacije (localhost:3000/locations/5)
 dobivam: 204
