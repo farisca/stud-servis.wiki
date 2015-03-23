@@ -69,29 +69,45 @@
 **URL parametri:** [category_id]  
 **Podaci:** -  
 **Odgovor servisa:** CODE 204  
-
+***
 ## Locations
 ***
-
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
-**Metoda:** POST  
-**URL parametri:** -  
-**Podaci:**  
-
-GET lokacija
-{"id":1,"city":"Sarajevo","created_at":"2015-03-23T13:19:35.312Z","updated_at":"2015-03-23T13:19:35.312Z"}
+**Opis:** Dobavljanje podataka o lokaciji na osnovu id-ja.  
+**URL:** /locations/[location_id]  
+**Metoda:** GET  
+**URL parametri:** [location_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200  
+```json
+{
+  "id": [integer],
+  "city": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
+```
 ***
-
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
+**Opis:** Kreiranje nove lokacije.  
+**URL:** /locations  
 **Metoda:** POST  
 **URL parametri:** -  
 **Podaci:**  
-
-POST lokacija
-saljem: { "location" : { "city" : "Zenica" }}
-dobivam: {"id":2,"city":"Zenica","created_at":"2015-03-23T13:21:10.737Z","updated_at":"2015-03-23T13:21:10.737Z"}
+```json
+{ 
+  "location" : { 
+    "city" : [string]
+  }
+}
+```
+dobivam: 
+```json
+{
+  "id": [integer],
+  "city": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
+```
 ***
 
 **Opis:** Kreiranje nove kategorije.  
