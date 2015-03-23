@@ -133,9 +133,9 @@ dobivam:
 **URL parametri:** -  
 **Podaci:** -   
 **Odgovor servisa:** status 204
-
+***
 ## Users
-
+***
 GET users
 **Odgovor servisa:** status 200
 ```json
@@ -151,6 +151,7 @@ GET users
   }
 }
 ```
+***
 POST users
 saljem: 
 ```json
@@ -175,6 +176,7 @@ saljem:
     "updated_at": [datetime]
 }
 ```
+***
 PUT users (localhost:3000/users/1)
 saljem:
 ```json
@@ -197,16 +199,18 @@ saljem:
     "updated_at": "2015-03-23T20:43:18.807Z"
 }
 ```
+***
 DELETE users (localhost:3000/users/12)
 **Odgovor servisa:** status 204
-
+***
 ## Companies
-
+***
 GET companies
 **Odgovor servisa:** status 200
 ```json
 {"id":1,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:46:18.376Z","updated_at":"2015-03-23T13:46:18.376Z"}
 ```
+***
 POST companies
 saljem: 
 ```json
@@ -216,6 +220,7 @@ saljem:
 ```json
 {"id":3,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:47:03.364Z","updated_at":"2015-03-23T13:47:03.364Z"}
 ```
+***
 PUT companies (localhost:3000/companies/4)
 saljem:
 ```json
@@ -235,11 +240,12 @@ saljem:
    "updated_at": "2015-03-23T20:00:51.329Z"
 }
 ```
+***
 DELETE companies
 **Odgovor servisa:** status 204
-
+***
 ## Jobs
-
+***
 GET jobs (localhost:3000/jobs/2)
 **Odgovor servisa:** status 200
 ```json
@@ -254,6 +260,7 @@ GET jobs (localhost:3000/jobs/2)
    "updated_at": "2015-03-23T20:31:19.738Z"
 }
 ```
+***
 POST jobs
 saljem:
 ```json
@@ -278,6 +285,7 @@ saljem:
     "updated_at": "2015-03-23T20:35:40.832Z"
 }
 ```
+***
 PUT jobs (localhost:3000/jobs/2)
 saljem: 
 ```json
@@ -302,11 +310,12 @@ saljem:
     "updated_at": "2015-03-23T20:32:22.411Z"
 }
 ```
+***
 DELETE job (localhost:3000/jobs/2)
 **Odgovor servisa:** status 204
-
+***
 ## Students
-
+***
 GET student (localhost:3000/students/5)
 **Odgovor servisa:** status 200
 ```json
@@ -323,6 +332,7 @@ GET student (localhost:3000/students/5)
     "updated_at": "2015-03-23T20:50:42.880Z"
 }
 ```
+***
 POST student:
 saljem: 
 ```json
@@ -343,6 +353,7 @@ saljem:
     "updated_at": "2015-03-23T20:50:42.880Z"
 }
 ```
+***
 PUT studnet (localhost:3000/students/5)
 saljem: 
 ```json
@@ -373,11 +384,12 @@ saljem:
     "updated_at": [datetime]
 }
 ```
+***
 DELETE student (localhost:3000/students/6)
 **Odgovor servisa:** status 204
-
+***
 ## Registrations
-
+***
 GET registration
 **Odgovor servisa:** status 200
 ```json
@@ -391,6 +403,7 @@ GET registration
   "updated_at": [datetime]
 }
 ```
+***
 POST registration
 saljem: 
 ```json
@@ -415,6 +428,7 @@ saljem:
   "updated_at": [datetime]
 } 
 ```
+***
 PUT registration (localhost:3000/registrations/1)
 saljem: 
 ```json
@@ -432,6 +446,7 @@ saljem:
   "updated_at": [datetime]
 }
 ```
+***
 DELETE registration (localhost:3000/registrations/3)
 **Odgovor servisa:** status 204
 , a u slucaju greske 404
