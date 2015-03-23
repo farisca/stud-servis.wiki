@@ -10,8 +10,9 @@
 **Primjer poziva:** .../jobs/[job_id]  
 
 ## Categories
+**Opis:** Prikaz podataka o kategoriji na osnovu id-ja.
 **URL:** /kategorija/[kategorija_id]  
-**Metoda:** GET 
+**Metoda:** GET  
 **URL parametri:**  [kategorija_id]  
 **Podaci:** -  
 **Odgovor servisa:** status 200
@@ -22,8 +23,7 @@
 "created_at": [datetime],
 "updated_at": [datetime]
 }
-˙˙˙
-
+˙˙˙  
 
 POST kategorija
 saljem: { "category" : { "name" : "elektrotehnika" }}
