@@ -30,8 +30,10 @@
 **Metoda:** POST  
 **URL parametri:** -  
 **Podaci:**  
-```json
-{ "category" : { "name" : "elektrotehnika" }}
+```javascript
+{ "category" : 
+{ "name" : [string] } 
+}
 ```  
 dobivam: {"id":5,"name":"elektrotehnika","created_at":"2015-03-23T13:27:45.540Z","updated_at":"2015-03-23T13:27:45.540Z"}
 
