@@ -139,11 +139,17 @@ dobivam: 204
 ## Users
 
 GET users
+```json
 {"user":{"id":1,"username":"faris","email":"cakaric","role":1,"active":1,"created_at":"2015-03-23T13:33:28.362Z","updated_at":"2015-03-23T13:33:28.362Z"}}
-
+```
 POST users
-saljem: {"user":{"username" : "faris", "email" : "cakaric" , "role":1, "active":1}}
-dobivam: {
+saljem: 
+```json
+{"user":{"username" : "faris", "email" : "cakaric" , "role":1, "active":1}}
+```
+dobivam: 
+```json
+{
     "id": 11,
     "username": "faris",
     "email": "cakaric",
@@ -152,16 +158,19 @@ dobivam: {
     "created_at": "2015-03-23T14:48:17.762Z",
     "updated_at": "2015-03-23T14:48:17.762Z"
 }
-
+```
 PUT users (localhost:3000/users/1)
 saljem:
+```json
 {
     "username": "Mirza",
     "email": "Cakaric",
     "role": 1,
     "active": 1
 }
+```
 dobivam: status 200
+```json
 {
     "id": 1,
     "username": "Mirza",
@@ -171,21 +180,32 @@ dobivam: status 200
     "created_at": "2015-03-23T20:30:00.759Z",
     "updated_at": "2015-03-23T20:43:18.807Z"
 }
+```
 DELETE users (localhost:3000/users/12)
 dobivam: status 204
 
 ## Companies
 
 GET companies
+```json
 {"id":1,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:46:18.376Z","updated_at":"2015-03-23T13:46:18.376Z"}
-
+```
 POST companies
-saljem: {"company":{"user_id" : 1, "name" : "ETF" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
-dobivam: status 201 {"id":3,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:47:03.364Z","updated_at":"2015-03-23T13:47:03.364Z"}
-
+saljem: 
+```json
+{"company":{"user_id" : 1, "name" : "ETF" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
+```
+dobivam: status 201 
+```json
+{"id":3,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:47:03.364Z","updated_at":"2015-03-23T13:47:03.364Z"}
+```
 PUT companies (localhost:3000/companies/4)
-saljem:{"company":{"user_id" : 1, "name" : "API" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
+saljem:
+```json
+{"company":{"user_id" : 1, "name" : "API" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
+```
 dobivam: status 200
+```json
 {
    "id": 4,
    "user_id": 1,
@@ -197,7 +217,7 @@ dobivam: status 200
    "created_at": "2015-03-23T20:00:28.437Z",
    "updated_at": "2015-03-23T20:00:51.329Z"
 }
-
+```
 DELETE companies
 dobivma: status 204
 
@@ -205,6 +225,7 @@ dobivma: status 204
 
 GET jobs (localhost:3000/jobs/2)
 dobivam: 
+```json
 {
    "id": 2,
    "category_id": 1,
@@ -215,9 +236,10 @@ dobivam:
    "created_at": "2015-03-23T20:31:19.738Z",
    "updated_at": "2015-03-23T20:31:19.738Z"
 }
-
+```
 POST jobs
 saljem:
+```json
 {
     "category_id": 1,
     "company_id": 1,
@@ -225,7 +247,9 @@ saljem:
     "location_id": 1,
     "duration": "2015-05-23T14:52:56.470Z"
 }
+```
 dobivam: status 201
+```json
 {
     "id": 3,
     "category_id": 1,
@@ -236,9 +260,10 @@ dobivam: status 201
     "created_at": "2015-03-23T20:35:40.832Z",
     "updated_at": "2015-03-23T20:35:40.832Z"
 }
-
+```
 PUT jobs (localhost:3000/jobs/2)
 saljem: 
+```json
 {
     "category_id": 1,
     "company_id": 1,
@@ -246,7 +271,9 @@ saljem:
     "location_id": 1,
     "duration": "2015-05-23T14:52:56.470Z"
 }
+```
 dobivam: status 200
+```json
 {
     "id": 2,
     "category_id": 1,
@@ -257,7 +284,7 @@ dobivam: status 200
     "created_at": "2015-03-23T20:31:19.738Z",
     "updated_at": "2015-03-23T20:32:22.411Z"
 }
-
+```
 DELETE job (localhost:3000/jobs/2)
 dobivam: 204
 
@@ -265,6 +292,7 @@ dobivam: 204
 
 GET student (localhost:3000/students/5)
 dobivam: 
+```json
 {
     "id": 5,
     "name": "faris",
@@ -277,10 +305,14 @@ dobivam:
     "created_at": "2015-03-23T20:50:42.880Z",
     "updated_at": "2015-03-23T20:50:42.880Z"
 }
-
+```
 POST student:
-saljem: {"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"etf", "cv":"proba", "user_id":1}}
+saljem: 
+```json
+{"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"etf", "cv":"proba", "user_id":1}}
+```
 dobivam: status 201
+```json
 {
     "id": 5,
     "name": "faris",
@@ -293,10 +325,14 @@ dobivam: status 201
     "created_at": "2015-03-23T20:50:42.880Z",
     "updated_at": "2015-03-23T20:50:42.880Z"
 }
-
+```
 PUT studnet (localhost:3000/students/5)
-saljem: {"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"ETF", "cv":"proba", "user_id":3}}
+saljem: 
+```json
+{"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"ETF", "cv":"proba", "user_id":3}}
+```
 dobivam:
+```json
 {
     "id": 5,
     "name": "faris",
@@ -309,7 +345,7 @@ dobivam:
     "created_at": "2015-03-23T20:50:42.880Z",
     "updated_at": "2015-03-23T20:55:07.988Z"
 }
-
+```
 DELETE student (localhost:3000/students/6)
 dobivam: status 204
 
@@ -317,6 +353,7 @@ dobivam: status 204
 
 GET registration
 dobivam: status 200
+```json
 {
     "id": 1,
     "job_id": 1,
@@ -326,10 +363,14 @@ dobivam: status 200
     "created_at": "2015-03-23T18:58:22.692Z",
     "updated_at": "2015-03-23T18:58:22.692Z"
 }
-
+```
 POST registration
-saljem: {"registration":{"job_id" : 1, "student_id" : 2 , "time":"2015-03-23T13:19:35.312Z", "active":1}}
+saljem: 
+```json
+{"registration":{"job_id" : 1, "student_id" : 2 , "time":"2015-03-23T13:19:35.312Z", "active":1}}
+```
 dobivam: status 201
+```json
 {
     "id": 1,
     "job_id": 1,
@@ -339,10 +380,14 @@ dobivam: status 201
     "created_at": "2015-03-23T18:58:22.692Z",
     "updated_at": "2015-03-23T18:58:22.692Z"
 } 
-
+```
 PUT registration (localhost:3000/registrations/1)
-saljem: {"registration":{"job_id" : 1, "student_id" : 2 , "time":"2014-03-23T13:19:35.312Z", "active":0}}
+saljem: 
+```json
+{"registration":{"job_id" : 1, "student_id" : 2 , "time":"2014-03-23T13:19:35.312Z", "active":0}}
+```
 dobivam: status 200
+```json
 {
     "id": 1,
     "job_id": 1,
@@ -352,6 +397,6 @@ dobivam: status 200
     "created_at": "2015-03-23T18:58:22.692Z",
     "updated_at": "2015-03-23T19:02:16.393Z"
 }
-
+```
 DELETE registration (localhost:3000/registrations/3)
 dobivam: status 204, a u slucaju greske 404
