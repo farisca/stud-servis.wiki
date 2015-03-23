@@ -25,17 +25,18 @@
 }
 ```   
 
-**Opis:** Kreiranje nove kategorije.
+**Opis:** Kreiranje nove kategorije.  
 **URL:** /kategorija  
 **Metoda:** POST  
 **URL parametri:** -  
 **Podaci:**  
 ```javascript
-{ "category" : 
-{ "name" : [string] } 
-}
+{ "category" : { "name" : [string] } }
 ```  
-dobivam: {"id":5,"name":"elektrotehnika","created_at":"2015-03-23T13:27:45.540Z","updated_at":"2015-03-23T13:27:45.540Z"}
+**Odgovor servisa:**   
+```json
+{"id":5,"name":"elektrotehnika","created_at":"2015-03-23T13:27:45.540Z","updated_at":"2015-03-23T13:27:45.540Z"}
+```  
 
 PUT kategorija  (localhost:3000/categories/6)
 saljem: { "category" : { "name" : "informatika" }}
