@@ -14,6 +14,8 @@
 }
 ```   
 
+***
+
 **Opis:** Kreiranje nove kategorije.  
 **URL:** /kategorija  
 **Metoda:** POST  
