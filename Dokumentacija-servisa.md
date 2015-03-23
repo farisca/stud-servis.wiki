@@ -329,21 +329,31 @@ saljem:
 PUT studnet (localhost:3000/students/5)
 saljem: 
 ```json
-{"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"ETF", "cv":"proba", "user_id":3}}
+{
+  "student": { 
+    "name" : [string], 
+    "surname" : [string], 
+    "location_id": [integer], 
+    "university": [string], 
+    "faculty": [string], 
+    "cv": [string], 
+    "user_id": [integer]
+  }
+}
 ```
 **Odgovor servisa:** status 200
 ```json
 {
-    "id": 5,
-    "name": "faris",
-    "surname": "cakaric",
-    "location_id": 1,
-    "university": "unsa",
-    "faculty": "ETF",
-    "cv": "proba",
-    "user_id": 3,
-    "created_at": "2015-03-23T20:50:42.880Z",
-    "updated_at": "2015-03-23T20:55:07.988Z"
+    "id": [integer],
+    "name": [string],
+    "surname": [string],
+    "location_id": [integer],
+    "university": [string],
+    "faculty": [string],
+    "cv": [string],
+    "user_id": [integer],
+    "created_at": [datetime],
+    "updated_at": [datetime]
 }
 ```
 DELETE student (localhost:3000/students/6)
@@ -355,30 +365,37 @@ GET registration
 **Odgovor servisa:** status 200
 ```json
 {
-    "id": 1,
-    "job_id": 1,
-    "student_id": 2,
-    "time": "2015-03-23T13:19:35.312Z",
-    "active": 1,
-    "created_at": "2015-03-23T18:58:22.692Z",
-    "updated_at": "2015-03-23T18:58:22.692Z"
+  "id": 1,
+  "job_id": 1,
+  "student_id": 2,
+  "time": [datetime],
+  "active": 1,
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 POST registration
 saljem: 
 ```json
-{"registration":{"job_id" : 1, "student_id" : 2 , "time":"2015-03-23T13:19:35.312Z", "active":1}}
+{
+  "registration": {
+    "job_id" : [integer],
+    "student_id" : [integer], 
+    "time":[datetime], 
+    "active": [integer]
+  }
+}
 ```
 **Odgovor servisa:** status 201
 ```json
 {
-    "id": 1,
-    "job_id": 1,
-    "student_id": 2,
-    "time": "2015-03-23T13:19:35.312Z",
-    "active": 1,
-    "created_at": "2015-03-23T18:58:22.692Z",
-    "updated_at": "2015-03-23T18:58:22.692Z"
+  "id": 1,
+  "job_id": 1,
+  "student_id": 2,
+  "time": [datetime],
+  "active": 1,
+  "created_at": [datetime],
+  "updated_at": [datetime]
 } 
 ```
 PUT registration (localhost:3000/registrations/1)
@@ -389,13 +406,13 @@ saljem:
 **Odgovor servisa:** status 200
 ```json
 {
-    "id": 1,
-    "job_id": 1,
-    "student_id": 2,
-    "time": "2014-03-23T13:19:35.312Z",
-    "active": 0,
-    "created_at": "2015-03-23T18:58:22.692Z",
-    "updated_at": "2015-03-23T19:02:16.393Z"
+  "id": 1,
+  "job_id": 1,
+  "student_id": 2,
+  "time": [datetime],
+  "active": 0,
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 DELETE registration (localhost:3000/registrations/3)
