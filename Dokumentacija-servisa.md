@@ -15,12 +15,15 @@
 **URL parametri:**  [kategorija_id]  
 **Podaci:** -  
 **Odgovor servisa:** status 200
+```json
 {
 "id": [integer],
 "name": [string],
 "created_at": [datetime],
 "updated_at": [datetime]
 }
+˙˙˙
+
 
 POST kategorija
 saljem: { "category" : { "name" : "elektrotehnika" }}
