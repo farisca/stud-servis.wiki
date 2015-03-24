@@ -6,4 +6,4 @@
 
 [Ruby on Rails Book](https://www.railstutorial.org/book/)
 
-[Tajma's Postman for testing] (chrome-extension://fdmmgilgnpjigdojojpjoooidkmcomcm/index.html)
+[Tajma's Postman for testing](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm)
