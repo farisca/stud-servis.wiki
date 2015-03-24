@@ -1,11 +1,11 @@
 ## Categories
 ***
 **Opis:** Prikaz podataka o kategoriji na osnovu id-ja.  
-**URL:** /kategorija/[kategorija_id]  
+**URL:** /categories/[category_id]  
 **Metoda:** GET  
-**URL parametri:**  [kategorija_id]  
+**URL parametri:**  [category_id]  
 **Podaci:** -  
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
   "id": [integer],
@@ -18,7 +18,7 @@
 ***
 
 **Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
+**URL:** /categories  
 **Metoda:** POST  
 **URL parametri:** -  
 **Podaci:**  
@@ -41,7 +41,7 @@
 ***
 
 **Opis:** Izmjena kategorije na osnovu njenog id-ja.  
-**URL:** /kategorija/[category_id]  
+**URL:** /categories/[category_id]  
 **Metoda:** PUT  
 **URL parametri:** [category_id]  
 **Podaci:**  
@@ -64,7 +64,7 @@
 ***
 
 **Opis:** Brisanje kategorije na osnovu id-ja.  
-**URL:** /kategorija/[category_id]  
+**URL:** /categories/[category_id]  
 **Metoda:** DELETE  
 **URL parametri:** [category_id]  
 **Podaci:** -  
@@ -132,12 +132,16 @@ dobivam:
 **Metoda:** DELETE  
 **URL parametri:** -  
 **Podaci:** -   
-**Odgovor servisa:** status 204
+**Odgovor servisa:** CODE 204
 ***
 ## Users
 ***
-GET users
-**Odgovor servisa:** status 200
+**Opis:** Prikaz podataka o korisniku na osnovu id-ja.  
+**URL:** /users/[user_id]  
+**Metoda:** GET  
+**URL parametri:**  [user_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200
 ```json
 {
   "user" : { 
@@ -152,8 +156,11 @@ GET users
 }
 ```
 ***
-POST users
-saljem: 
+**Opis:** Kreiranje novog korisnika.  
+**URL:** /users  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 ```json
 {
   "user" : {
@@ -164,16 +171,16 @@ saljem:
   }
 }
 ```
-**Odgovor servisa:** status 201
+**Odgovor servisa:** CODE 201
 ```json
 {
-    "id": [integer],
-    "username": [string],
-    "email": [string],
-    "role": [integer],
-    "active": [integer],
-    "created_at": [datetime],
-    "updated_at": [datetime]
+  "id": [integer],
+  "username": [string],
+  "email": [string],
+  "role": [integer],
+  "active": [integer],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
@@ -181,108 +188,169 @@ PUT users (localhost:3000/users/1)
 saljem:
 ```json
 {
-    "username": "Mirza",
-    "email": "Cakaric",
-    "role": 1,
-    "active": 1
+  "username": [string],
+  "email": [string],
+  "role": [integer],
+  "active": [integer]
 }
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
-    "id": 1,
-    "username": "Mirza",
-    "email": "Cakaric",
-    "role": 1,
-    "active": 1,
-    "created_at": "2015-03-23T20:30:00.759Z",
-    "updated_at": "2015-03-23T20:43:18.807Z"
+  "id": [integer],
+  "username": [string],
+  "email": [string],
+  "role": [integer],
+  "active": [integer],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
-DELETE users (localhost:3000/users/12)
-**Odgovor servisa:** status 204
+**Opis:** Brisanje korisnika na osnovu id-ja.  
+**URL:** /users/[user_id]  
+**Metoda:** DELETE  
+**URL parametri:** [user_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204
 ***
 ## Companies
 ***
-GET companies
-**Odgovor servisa:** status 200
+**Opis:** Prikaz podataka o poslodavcu na osnovu id-ja.  
+**URL:** /companies/[company_id]  
+**Metoda:** GET  
+**URL parametri:**  [company_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200
 ```json
-{"id":1,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:46:18.376Z","updated_at":"2015-03-23T13:46:18.376Z"}
+{
+  "id": [integer],
+  "user_id": [integer],
+  "name": [string],
+  "location_id": [integer],
+  "description": [string],
+  "web": [string],
+  "phone": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
 ```
 ***
-POST companies
+**Opis:** Kreiranje novog poslodavca.  
+**URL:** /companies  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 saljem: 
 ```json
-{"company":{"user_id" : 1, "name" : "ETF" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
+{
+  "company": {
+    "user_id" : [integer], 
+    "name" : [string],
+    "location_id": [integer], 
+    "description": [string],
+    "web": [string], 
+    "phone": [string]
+  }
+}
 ```
-**Odgovor servisa:** status 201
+**Odgovor servisa:** CODE 201
 ```json
-{"id":3,"user_id":1,"name":"ETF","location_id":1,"description":"Opis.","web":"www.etf.ba","phone":"061917190","created_at":"2015-03-23T13:47:03.364Z","updated_at":"2015-03-23T13:47:03.364Z"}
+{
+  "id": [integer],
+  "user_id": [integer],
+  "name": [string],
+  "location_id": [integer],
+  "description": [string],
+  "web": [string],
+  "phone": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
 ```
 ***
 PUT companies (localhost:3000/companies/4)
 saljem:
 ```json
-{"company":{"user_id" : 1, "name" : "API" , "location_id":1, "description":"Opis.", "web":"www.etf.ba", "phone":"061917190"}}
+{
+  "company": { 
+    "user_id":  [integer], 
+    "name": [string], 
+    "location_id": [integer], 
+    "description": [string], 
+    "web": [string], 
+    "phone": [string]
+  }
+}
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
-   "id": 4,
-   "user_id": 1,
-   "name": "API",
-   "location_id": 1,
-   "description": "Opis.",
-   "web": "www.etf.ba",
-   "phone": "061917190",
-   "created_at": "2015-03-23T20:00:28.437Z",
-   "updated_at": "2015-03-23T20:00:51.329Z"
+  "id": [integer],
+  "user_id": [integer],
+  "name": [string],
+  "location_id": [integer],
+  "description": [string],
+  "web": [string],
+  "phone": [string],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
-DELETE companies
-**Odgovor servisa:** status 204
+**Opis:** Brisanje poslodavaca na osnovu id-ja.  
+**URL:** /companies/[company_id]  
+**Metoda:** DELETE  
+**URL parametri:** [company_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204
 ***
 ## Jobs
 ***
-GET jobs (localhost:3000/jobs/2)
-**Odgovor servisa:** status 200
+**Opis:** Prikaz podataka o oglasu na osnovu id-ja.  
+**URL:** /jobs/[job_id]  
+**Metoda:** GET  
+**URL parametri:**  [job_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200
 ```json
 {
-   "id": 2,
-   "category_id": 1,
-   "company_id": 1,
-   "description": "drugi posao",
-   "location_id": 1,
-   "duration": "2015-05-23T14:52:56.470Z",
-   "created_at": "2015-03-23T20:31:19.738Z",
-   "updated_at": "2015-03-23T20:31:19.738Z"
+  "id": [integer],
+  "category_id": [integer],
+  "company_id": [integer],
+  "description": [string],
+  "location_id": [integer],
+  "duration": [datetime],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
-POST jobs
-saljem:
+**Opis:** Kreiranje novog oglasa.  
+**URL:** /jobs  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**  
 ```json
 {
-    "category_id": 1,
-    "company_id": 1,
-    "description": "drugi posao",
-    "location_id": 1,
-    "duration": "2015-05-23T14:52:56.470Z"
+  "category_id": [integer],
+  "company_id": [integer],
+  "description": "drugi posao",
+  "location_id": [integer],
+  "duration": [datetime]
 }
 ```
-**Odgovor servisa:** status 201
+**Odgovor servisa:** CODE 201
 ```json
 {
-    "id": 3,
-    "category_id": 1,
-    "company_id": 1,
-    "description": "drugi posao",
-    "location_id": 1,
-    "duration": "2015-05-23T14:52:56.470Z",
-    "created_at": "2015-03-23T20:35:40.832Z",
-    "updated_at": "2015-03-23T20:35:40.832Z"
+  "id": [integer],
+  "category_id": [integer],
+  "company_id": [integer],
+  "description": [string],
+  "location_id": [integer],
+  "duration": [datetime],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
@@ -290,67 +358,88 @@ PUT jobs (localhost:3000/jobs/2)
 saljem: 
 ```json
 {
-    "category_id": 1,
-    "company_id": 1,
-    "description": "Opis drugog posla",
-    "location_id": 1,
-    "duration": "2015-05-23T14:52:56.470Z"
+  "category_id": [integer],
+  "company_id": [integer],
+  "description": [string],
+  "location_id": [integer],
+  "duration": [datetime]
 }
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
-    "id": 2,
-    "category_id": 1,
-    "company_id": 1,
-    "description": "Opis drugog posla",
-    "location_id": 1,
-    "duration": "2015-05-23T14:52:56.470Z",
-    "created_at": "2015-03-23T20:31:19.738Z",
-    "updated_at": "2015-03-23T20:32:22.411Z"
+  "id": [integer],
+  "category_id": [integer],
+  "company_id": [integer],
+  "description": [string],
+  "location_id": [integer],
+  "duration": [datetime],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
-DELETE job (localhost:3000/jobs/2)
-**Odgovor servisa:** status 204
+**Opis:** Brisanje oglasa na osnovu id-ja.  
+**URL:** /jobs/[job_id]  
+**Metoda:** DELETE  
+**URL parametri:** [job_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204
 ***
 ## Students
 ***
-GET student (localhost:3000/students/5)
-**Odgovor servisa:** status 200
+**Opis:** Prikaz podataka o studentu na osnovu id-ja.  
+**URL:** /students/[student_id]  
+**Metoda:** GET  
+**URL parametri:**  [student_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200
 ```json
 {
-    "id": 5,
-    "name": "faris",
-    "surname": "cakaric",
-    "location_id": 1,
-    "university": "unsa",
-    "faculty": "etf",
-    "cv": "proba",
-    "user_id": 3,
-    "created_at": "2015-03-23T20:50:42.880Z",
-    "updated_at": "2015-03-23T20:50:42.880Z"
+  "id": [integer],
+  "name": [string],
+  "surname": [string],
+  "location_id": [integer],
+  "university": [string],
+  "faculty": [string],
+  "cv": [string],
+  "user_id": [integer],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
-POST student:
-saljem: 
-```json
-{"student":{"name" : "faris", "surname" : "cakaric" , "location_id":1, "university":"unsa", "faculty":"etf", "cv":"proba", "user_id":1}}
-```
-**Odgovor servisa:** status 201
+**Opis:** Kreiranje novog studenta.  
+**URL:** /students  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**   
 ```json
 {
-    "id": 5,
-    "name": "faris",
-    "surname": "cakaric",
-    "location_id": 1,
-    "university": "unsa",
-    "faculty": "etf",
-    "cv": "proba",
-    "user_id": 3,
-    "created_at": "2015-03-23T20:50:42.880Z",
-    "updated_at": "2015-03-23T20:50:42.880Z"
+  "student" : {
+    "name" : [string], 
+    "surname" : [string], 
+    "location_id": [integer], 
+    "university": [string], 
+    "faculty": [string], 
+    "cv": [string], 
+    "user_id":[integer]
+  }
+}
+```
+**Odgovor servisa:** CODE 201
+```json
+{
+  "id": [integer],
+  "name": [string],
+  "surname": [string],
+  "location_id": [integer],
+  "university": [string],
+  "faculty": [string],
+  "cv": [string],
+  "user_id": [integer],
+  "created_at": [datetime],
+  "updated_at": [datetime]
 }
 ```
 ***
@@ -369,43 +458,54 @@ saljem:
   }
 }
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
-    "id": [integer],
-    "name": [string],
-    "surname": [string],
-    "location_id": [integer],
-    "university": [string],
-    "faculty": [string],
-    "cv": [string],
-    "user_id": [integer],
-    "created_at": [datetime],
-    "updated_at": [datetime]
-}
-```
-***
-DELETE student (localhost:3000/students/6)
-**Odgovor servisa:** status 204
-***
-## Registrations
-***
-GET registration
-**Odgovor servisa:** status 200
-```json
-{
-  "id": 1,
-  "job_id": 1,
-  "student_id": 2,
-  "time": [datetime],
-  "active": 1,
+  "id": [integer],
+  "name": [string],
+  "surname": [string],
+  "location_id": [integer],
+  "university": [string],
+  "faculty": [string],
+  "cv": [string],
+  "user_id": [integer],
   "created_at": [datetime],
   "updated_at": [datetime]
 }
 ```
 ***
-POST registration
-saljem: 
+**Opis:** Brisanje studenata na osnovu id-ja.  
+**URL:** /students/[student_id]  
+**Metoda:** DELETE  
+**URL parametri:** [student_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204
+***
+## Registrations
+***
+**Opis:** Prikaz podataka o prijavama na poslove na osnovu id-ja.  
+**URL:** /registrations/[registration_id]  
+**Metoda:** GET  
+**URL parametri:**  [registration_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 200
+```json
+{
+  "id": [integer],
+  "job_id": [integer],
+  "student_id": [integer],
+  "time": [datetime],
+  "active": [integer],
+  "created_at": [datetime],
+  "updated_at": [datetime]
+}
+```
+***
+**Opis:** Kreiranje nove prijave na posao.  
+**URL:** /registrations  
+**Metoda:** POST  
+**URL parametri:** -  
+**Podaci:**   
 ```json
 {
   "registration": {
@@ -416,14 +516,14 @@ saljem:
   }
 }
 ```
-**Odgovor servisa:** status 201
+**Odgovor servisa:** CODE 201
 ```json
 {
-  "id": 1,
-  "job_id": 1,
-  "student_id": 2,
+  "id": [integer],
+  "job_id": [integer],
+  "student_id": [integer],
   "time": [datetime],
-  "active": 1,
+  "active": [integer],
   "created_at": [datetime],
   "updated_at": [datetime]
 } 
@@ -432,21 +532,31 @@ saljem:
 PUT registration (localhost:3000/registrations/1)
 saljem: 
 ```json
-{"registration":{"job_id" : 1, "student_id" : 2 , "time":"2014-03-23T13:19:35.312Z", "active":0}}
+{
+  "registration": {
+    "job_id": [integer], 
+    "student_id": [integer], 
+    "time": [datetime], 
+    "active": [integer]
+  }
+}
 ```
-**Odgovor servisa:** status 200
+**Odgovor servisa:** CODE 200
 ```json
 {
-  "id": 1,
-  "job_id": 1,
-  "student_id": 2,
+  "id": [integer],
+  "job_id": [integer],
+  "student_id": [integer],
   "time": [datetime],
-  "active": 0,
+  "active": [integer],
   "created_at": [datetime],
   "updated_at": [datetime]
 }
 ```
 ***
-DELETE registration (localhost:3000/registrations/3)
-**Odgovor servisa:** status 204
-, a u slucaju greske 404
+**Opis:** Brisanje prijava na osnovu id-ja.  
+**URL:** /registrations/[registration_id]  
+**Metoda:** DELETE  
+**URL parametri:** [registration_id]  
+**Podaci:** -  
+**Odgovor servisa:** CODE 204
