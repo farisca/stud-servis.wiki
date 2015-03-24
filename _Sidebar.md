@@ -5,3 +5,5 @@
 [Tajma's notes](https://docs.google.com/document/d/1-_IcpdKcZy7G0821q_7iZ1NhbdDJpfq7ZykgayFCK_w/edit?usp=sharing)
 
 [Ruby on Rails Book](https://www.railstutorial.org/book/)
+
+[Tajma's Postman for testing] (chrome-extension://fdmmgilgnpjigdojojpjoooidkmcomcm/index.html)
