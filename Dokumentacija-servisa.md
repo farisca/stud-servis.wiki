@@ -99,7 +99,7 @@
   }
 }
 ```
-dobivam: 
+**Odgovor servisa:** CODE 201 
 ```json
 {
   "id": [integer],
@@ -110,15 +110,19 @@ dobivam:
 ```
 ***
 
-**Opis:** Kreiranje nove kategorije.  
-**URL:** /kategorija  
-**Metoda:** POST  
-**URL parametri:** -  
-**Podaci:**  
-
-PUT lokacije (localhost:3000/locations/3)
-saljem: { "location" : { "city" : "Novo Sarajevo" }}
-dobivam: 
+**Opis:** Izmjena lokacije na osnovu njenog id-ja.  
+**URL:** /locations/[location_id]  
+**Metoda:** PUT  
+**URL parametri:** [location_id]  
+**Podaci:**
+```json  
+{
+  "location": { 
+    "city": [integer]
+  }
+}
+```
+**Odgovor servisa:** CODE 200 
 {
   "id": [integer],
   "city": [string],
@@ -184,8 +188,11 @@ dobivam:
 }
 ```
 ***
-PUT users (localhost:3000/users/1)
-saljem:
+**Opis:** Izmjena korisnika na osnovu njegovog id-ja.  
+**URL:** /users/[user_id]  
+**Metoda:** PUT  
+**URL parametri:** [user_id]  
+**Podaci:**
 ```json
 {
   "username": [string],
@@ -269,7 +276,11 @@ saljem:
 }
 ```
 ***
-PUT companies (localhost:3000/companies/4)
+**Opis:** Izmjena poslodavca na osnovu njenog id-ja.  
+**URL:** /companies/[company_id]  
+**Metoda:** PUT  
+**URL parametri:** [company_id]  
+**Podaci:**
 saljem:
 ```json
 {
@@ -354,8 +365,11 @@ saljem:
 }
 ```
 ***
-PUT jobs (localhost:3000/jobs/2)
-saljem: 
+**Opis:** Izmjena oglasa na osnovu nogovog id-ja.  
+**URL:** /jobs/[job_id]  
+**Metoda:** PUT  
+**URL parametri:** [job_id]  
+**Podaci:** 
 ```json
 {
   "category_id": [integer],
@@ -443,8 +457,11 @@ saljem:
 }
 ```
 ***
-PUT studnet (localhost:3000/students/5)
-saljem: 
+**Opis:** Izmjena podataka o studentu na osnovu njegovog id-ja.  
+**URL:** /students/[student_id]  
+**Metoda:** PUT  
+**URL parametri:** [student_id]  
+**Podaci:**
 ```json
 {
   "student": { 
@@ -529,8 +546,11 @@ saljem:
 } 
 ```
 ***
-PUT registration (localhost:3000/registrations/1)
-saljem: 
+**Opis:** Izmjena prijave na oglas na osnovu njenog id-ja.  
+**URL:** /registrations/[registration_id]  
+**Metoda:** PUT  
+**URL parametri:** [registration_id]  
+**Podaci:**
 ```json
 {
   "registration": {
