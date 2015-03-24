@@ -123,12 +123,14 @@
 }
 ```
 **Odgovor servisa:** CODE 200 
+```json
 {
   "id": [integer],
   "city": [string],
   "created_at": [datetime],
   "updated_at": [datetime]
 }
+```
 ***
 
 **Opis:** Brisanje lokacije na osnovu id-ja.  
