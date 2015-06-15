@@ -1,7 +1,8 @@
 # Dobrodosli na repozitorij Studentskog servisa!
-![](http://frpic.com/vectors/student-clipart/student-clipart-3.png)
 
 **[Dokumentacija](https://github.com/farisca/stud-servis/raw/master/docs/dokumentacija.pdf)**
+
+![](http://frpic.com/vectors/student-clipart/student-clipart-3.png)
 
 **10.3.2015.**
 
